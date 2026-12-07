@@ -1,0 +1,22 @@
+{
+  "name": "@velo/pay",
+  "version": "0.1.0",
+  "description": "Velo SDK: create USDC invoices on Stellar and verify Velo webhooks.",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/index.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.3"
+  }
+}
