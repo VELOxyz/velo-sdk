@@ -1,14 +1,14 @@
 # @velo/pay
 
-TypeScript SDK for [Velo](https://github.com/daniel6yi8-gif/velo-core): create USDC invoices on Stellar and verify Velo webhooks. Zero runtime dependencies, Node 18+.
+TypeScript SDK for [Velo](https://github.com/VELOxyz/velo-core): create USDC invoices on Stellar and verify Velo webhooks. Zero runtime dependencies, Node 18+.
 
 Velo is split into three repos:
 
 | Repo | What |
 |---|---|
-| [velo-core](https://github.com/daniel6yi8-gif/velo-core) | API (NestJS), Horizon reconciler (Rust), Postgres schema |
-| [velo-dashboard](https://github.com/daniel6yi8-gif/velo-dashboard) | Merchant dashboard + hosted checkout (`/pay/:id`), Next.js |
-| [velo-sdk](https://github.com/daniel6yi8-gif/velo-sdk) | `@velo/pay`: create invoices, verify webhooks |
+| [velo-core](https://github.com/VELOxyz/velo-core) | API (NestJS), Horizon reconciler (Rust), Postgres schema |
+| [velo-dashboard](https://github.com/VELOxyz/velo-dashboard) | Merchant dashboard + hosted checkout (`/pay/:id`), Next.js |
+| [velo-sdk](https://github.com/VELOxyz/velo-sdk) | `@velo/pay`: create invoices, verify webhooks |
 
 ## Use
 
